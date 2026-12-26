@@ -75,3 +75,17 @@ Code in this repo: Aarav Chouksey and Divyarth Jain.
 This copy preserves the history of the [original collaborative project](https://github.com/divyarthjain/nc-cmos-stability) and the original paper and code credits.
 
 **Transistor models:** W. Zhao and Y. Cao, "New generation of predictive technology model for sub-45 nm early design exploration," *IEEE Trans. Electron Devices*, vol. 53, no. 11, 2006.
+
+## Project pictures
+
+![Project view](docs/showcase/project-view.png)
+
+Forward and reverse voltage-transfer curves replotted from saved ngspice sweeps. Simulation, not silicon measurements.
+
+![Cold corners](docs/showcase/cold-corners.png)
+
+At the 0.8 nominal ratio, the saved cold cases fail 9/9 for Tc = 450 K versus 3/9 for Tc = 700 K. Source: simulation/results/results.json to E4, T = −40 °C, r_nom = 0.8. Binary fail criterion is from the study. Original paper and code credits unchanged.
+
+![Swing and current](docs/showcase/swing-and-current.png)
+
+Subthreshold swing and on-current at five points from the project’s saved SS experiment. Source: simulation/results/results.json to SS (ss_avg, ion); nominal ratios as stored. Original paper and code authors as credited in repository.
